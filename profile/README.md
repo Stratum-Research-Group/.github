@@ -9,7 +9,7 @@ The aim is to understand what exists, question its limits and build new paths fr
 ## Research and projects
 
 ### Model architectures and memory
-- [IMF: Interaction Primitive Families](https://github.com/Stratum-Research-Group/imf): Higher-Dimensional Virtual Grid Memory, Sub-Bit Polytope Inference, and using High to the Gosset E8 Polytope, the 24-Dimensional Leech Lattice Lambda_24, and Sub-Bit Polytope Quantization, Transfinite and Infinite-Dimensional Spaces and using Geometry within such spaces as the actual models, ie Sacred Sanctum: Foundations of Sovereign Intelligence. 
+- [IMF: Interaction Primitive Families](https://github.com/Stratum-Research-Group/imf): Higher-Dimensional Virtual Grid Memory, Sub-Bit Polytope Inference, and using High to the Gosset E8 Polytope, the 24-Dimensional Leech Lattice Lambda_24, and Sub-Bit Polytope Quantization, Transfinite and Infinite-Dimensional Spaces and using Geometry within such spaces as the actual model, ie Sacred Sanctum: Foundations of Sovereign Intelligence. 
 - [WEFT](https://github.com/Stratum-Research-Group/WEFT): Sequence-model research combining local attention with an exponentially decayed recurrent memory.
 - [SandyRust](https://github.com/Stratum-Research-Group/SandyRust): A Rust transformer and modular deep-learning laboratory for exploring model internals and architectural changes.
 - [Ya-Sp-ace 01](https://github.com/Stratum-Research-Group/Ya-Sp-ace-01): An experimental multimodal world-model project exploring shared representations, predictive dynamics and action-conditioned planning.
