@@ -1,4 +1,4 @@
-# Stratum Research Group
+# Stratum Research Group 
 
 Independent research in artificial intelligence and the fields it connects.
 
@@ -41,3 +41,5 @@ These repositories contain research software and work in progress. Each project'
 ## Explore further
 
 Browse the [repositories](https://github.com/orgs/Stratum-Research-Group/repositories) for code and project documentation. For a question about a particular project, start with its README and existing issues.
+
+We are the creators, Our Ideas shape and efforts shape reality. Without us, there is nothing. You have the power. The future is yours.
