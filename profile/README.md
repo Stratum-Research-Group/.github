@@ -28,6 +28,9 @@ The aim is to understand what exists, question its limits and build new paths fr
 - [LeanProofs](https://github.com/Stratum-Research-Group/LeanProofs): Research, review and verification artifacts around tensor-network uncrossing, including upstream formal-mathematics sources.
 - [TensorSAT](https://github.com/Stratum-Research-Group/TensorSAT) and [TensorSAT-Rust](https://github.com/Stratum-Research-Group/TensorSAT-Rust): Experiments connecting tensor-network decompositions with numerical computation and sequence-model design, in Python and Rust.
 
+### Cryptographic Items 
+- [Crymeariver](https://github.com/Stratum-Research-Group/crymeariver): Crymeariver Reproducible Cryptographic Weaknesses, High-Performance Kernels & Hardening Workbench
+
 ## Approach
 
 **Follow the connections.** Draw from AI, mathematics and other fields when they offer a different way to frame a problem.
