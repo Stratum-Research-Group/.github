@@ -29,7 +29,7 @@ The aim is to understand what exists, question its limits and build new paths fr
 - [TensorSAT](https://github.com/Stratum-Research-Group/TensorSAT) and [TensorSAT-Rust](https://github.com/Stratum-Research-Group/TensorSAT-Rust): Experiments connecting tensor-network decompositions with numerical computation and sequence-model design, in Python and Rust.
 
 ### Cryptographic Items 
-- [Crymeariver](https://github.com/Stratum-Research-Group/crymeariver): Crymeariver Reproducible Cryptographic Weaknesses, High-Performance Kernels & Hardening Workbench
+- [Crymeariver](https://github.com/Stratum-Research-Group/crymeariver): Reproducible Cryptographic Weaknesses, High-Performance Kernels & Hardening Workbench
 
 ## Approach
 
